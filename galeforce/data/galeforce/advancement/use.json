@@ -1,0 +1,25 @@
+{
+  "criteria": {
+    "use": {
+      "trigger": "minecraft:using_item",
+      "conditions": {
+        "item": {
+          "items": "minecraft:mace",
+          "predicates": {
+            "minecraft:enchantments": [
+              {
+                "enchantments": [
+                  "galeforce:updraft",
+                  "galeforce:downburst"
+                ]
+              }
+            ]
+          }
+        }
+      }
+    }
+  },
+  "rewards": {
+    "function": "galeforce:use"
+  }
+}

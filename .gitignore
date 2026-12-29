@@ -1,0 +1,3 @@
+world-backups/
+*.zip
+__pycache__/

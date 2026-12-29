@@ -1,0 +1,44 @@
+**Galeforce** adds two mace enchantments powered by wind charges. Launch yourself up, then come crashing down.
+
+## Enchantments
+
+- **Updraft (I-III):** right click on the ground to launch into the air. You take no fall damage from the launch.
+- **Downburst (I-III):** right click in the air to slam back down.
+
+Each use costs one wind charge, and higher levels are stronger. Put both on one mace, or mix levels to suit how you play.
+
+| Level | Updraft launch height |
+|---|---|
+| I | about 5 blocks |
+| II | about 8 blocks |
+| III | about 12 blocks |
+
+Mace damage isn't changed. The extra height still counts towards your smash attack, just like any other fall.
+
+## Where to find them
+
+Both are level I enchanted books from trial chamber vaults. Combine matching books in an anvil for higher levels.
+
+- **Updraft:** 8% chance from normal vaults
+- **Downburst:** 5% chance from ominous vaults
+
+The books are a bonus on top of the normal vault loot. They can't be found in the enchanting table, villager trades or other loot.
+
+## Settings
+
+Operators can run `/function galeforce:menu` to change:
+
+- upward boost on or off
+- upward and downward strength
+- how high you must be to slam
+- cooldown
+- wind charge cost
+- drop chance of each book
+
+Changes apply to everyone right away.
+
+## Good to know
+
+- Works in singleplayer and on servers. Players don't need to install anything.
+- Add it to an existing world, then reopen the world or restart the server. `/reload` isn't enough the first time.
+- It replaces the main loot tables of normal and ominous vaults, so it may conflict with other datapacks that change the same ones.

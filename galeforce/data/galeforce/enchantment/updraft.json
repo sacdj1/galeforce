@@ -1,0 +1,1233 @@
+{
+  "description": {
+    "translate": "enchantment.galeforce.updraft",
+    "fallback": "Updraft"
+  },
+  "supported_items": "#minecraft:enchantable/mace",
+  "weight": 2,
+  "max_level": 3,
+  "min_cost": {
+    "base": 15,
+    "per_level_above_first": 9
+  },
+  "max_cost": {
+    "base": 65,
+    "per_level_above_first": 9
+  },
+  "anvil_cost": 4,
+  "slots": [
+    "mainhand"
+  ],
+  "effects": {
+    "minecraft:tick": [
+      {
+        "effect": {
+          "type": "minecraft:run_function",
+          "function": "galeforce:setup"
+        }
+      },
+      {
+        "requirements": {
+          "condition": "minecraft:entity_scores",
+          "type": "minecraft:entity_scores",
+          "entity": "this",
+          "scores": {
+            "gf.go": 1,
+            "gf.pitch": {
+              "min": -90,
+              "max": -71
+            },
+            "gf.b8": 1
+          }
+        },
+        "effect": {
+          "type": "minecraft:apply_impulse",
+          "direction": [
+            0.0,
+            0.17365,
+            0.98481
+          ],
+          "coordinate_scale": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "magnitude": {
+            "type": "minecraft:linear",
+            "base": 0.8,
+            "per_level_above_first": 0.24
+          }
+        }
+      },
+      {
+        "requirements": {
+          "condition": "minecraft:entity_scores",
+          "type": "minecraft:entity_scores",
+          "entity": "this",
+          "scores": {
+            "gf.go": 1,
+            "gf.pitch": {
+              "min": -90,
+              "max": -71
+            },
+            "gf.b4": 1
+          }
+        },
+        "effect": {
+          "type": "minecraft:apply_impulse",
+          "direction": [
+            0.0,
+            0.17365,
+            0.98481
+          ],
+          "coordinate_scale": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "magnitude": {
+            "type": "minecraft:linear",
+            "base": 0.4,
+            "per_level_above_first": 0.12
+          }
+        }
+      },
+      {
+        "requirements": {
+          "condition": "minecraft:entity_scores",
+          "type": "minecraft:entity_scores",
+          "entity": "this",
+          "scores": {
+            "gf.go": 1,
+            "gf.pitch": {
+              "min": -90,
+              "max": -71
+            },
+            "gf.b2": 1
+          }
+        },
+        "effect": {
+          "type": "minecraft:apply_impulse",
+          "direction": [
+            0.0,
+            0.17365,
+            0.98481
+          ],
+          "coordinate_scale": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "magnitude": {
+            "type": "minecraft:linear",
+            "base": 0.2,
+            "per_level_above_first": 0.06
+          }
+        }
+      },
+      {
+        "requirements": {
+          "condition": "minecraft:entity_scores",
+          "type": "minecraft:entity_scores",
+          "entity": "this",
+          "scores": {
+            "gf.go": 1,
+            "gf.pitch": {
+              "min": -90,
+              "max": -71
+            },
+            "gf.b1": 1
+          }
+        },
+        "effect": {
+          "type": "minecraft:apply_impulse",
+          "direction": [
+            0.0,
+            0.17365,
+            0.98481
+          ],
+          "coordinate_scale": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "magnitude": {
+            "type": "minecraft:linear",
+            "base": 0.1,
+            "per_level_above_first": 0.03
+          }
+        }
+      },
+      {
+        "requirements": {
+          "condition": "minecraft:entity_scores",
+          "type": "minecraft:entity_scores",
+          "entity": "this",
+          "scores": {
+            "gf.go": 1,
+            "gf.pitch": {
+              "min": -70,
+              "max": -51
+            },
+            "gf.b8": 1
+          }
+        },
+        "effect": {
+          "type": "minecraft:apply_impulse",
+          "direction": [
+            0.0,
+            0.5,
+            0.86603
+          ],
+          "coordinate_scale": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "magnitude": {
+            "type": "minecraft:linear",
+            "base": 0.8,
+            "per_level_above_first": 0.24
+          }
+        }
+      },
+      {
+        "requirements": {
+          "condition": "minecraft:entity_scores",
+          "type": "minecraft:entity_scores",
+          "entity": "this",
+          "scores": {
+            "gf.go": 1,
+            "gf.pitch": {
+              "min": -70,
+              "max": -51
+            },
+            "gf.b4": 1
+          }
+        },
+        "effect": {
+          "type": "minecraft:apply_impulse",
+          "direction": [
+            0.0,
+            0.5,
+            0.86603
+          ],
+          "coordinate_scale": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "magnitude": {
+            "type": "minecraft:linear",
+            "base": 0.4,
+            "per_level_above_first": 0.12
+          }
+        }
+      },
+      {
+        "requirements": {
+          "condition": "minecraft:entity_scores",
+          "type": "minecraft:entity_scores",
+          "entity": "this",
+          "scores": {
+            "gf.go": 1,
+            "gf.pitch": {
+              "min": -70,
+              "max": -51
+            },
+            "gf.b2": 1
+          }
+        },
+        "effect": {
+          "type": "minecraft:apply_impulse",
+          "direction": [
+            0.0,
+            0.5,
+            0.86603
+          ],
+          "coordinate_scale": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "magnitude": {
+            "type": "minecraft:linear",
+            "base": 0.2,
+            "per_level_above_first": 0.06
+          }
+        }
+      },
+      {
+        "requirements": {
+          "condition": "minecraft:entity_scores",
+          "type": "minecraft:entity_scores",
+          "entity": "this",
+          "scores": {
+            "gf.go": 1,
+            "gf.pitch": {
+              "min": -70,
+              "max": -51
+            },
+            "gf.b1": 1
+          }
+        },
+        "effect": {
+          "type": "minecraft:apply_impulse",
+          "direction": [
+            0.0,
+            0.5,
+            0.86603
+          ],
+          "coordinate_scale": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "magnitude": {
+            "type": "minecraft:linear",
+            "base": 0.1,
+            "per_level_above_first": 0.03
+          }
+        }
+      },
+      {
+        "requirements": {
+          "condition": "minecraft:entity_scores",
+          "type": "minecraft:entity_scores",
+          "entity": "this",
+          "scores": {
+            "gf.go": 1,
+            "gf.pitch": {
+              "min": -50,
+              "max": -31
+            },
+            "gf.b8": 1
+          }
+        },
+        "effect": {
+          "type": "minecraft:apply_impulse",
+          "direction": [
+            0.0,
+            0.76604,
+            0.64279
+          ],
+          "coordinate_scale": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "magnitude": {
+            "type": "minecraft:linear",
+            "base": 0.8,
+            "per_level_above_first": 0.24
+          }
+        }
+      },
+      {
+        "requirements": {
+          "condition": "minecraft:entity_scores",
+          "type": "minecraft:entity_scores",
+          "entity": "this",
+          "scores": {
+            "gf.go": 1,
+            "gf.pitch": {
+              "min": -50,
+              "max": -31
+            },
+            "gf.b4": 1
+          }
+        },
+        "effect": {
+          "type": "minecraft:apply_impulse",
+          "direction": [
+            0.0,
+            0.76604,
+            0.64279
+          ],
+          "coordinate_scale": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "magnitude": {
+            "type": "minecraft:linear",
+            "base": 0.4,
+            "per_level_above_first": 0.12
+          }
+        }
+      },
+      {
+        "requirements": {
+          "condition": "minecraft:entity_scores",
+          "type": "minecraft:entity_scores",
+          "entity": "this",
+          "scores": {
+            "gf.go": 1,
+            "gf.pitch": {
+              "min": -50,
+              "max": -31
+            },
+            "gf.b2": 1
+          }
+        },
+        "effect": {
+          "type": "minecraft:apply_impulse",
+          "direction": [
+            0.0,
+            0.76604,
+            0.64279
+          ],
+          "coordinate_scale": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "magnitude": {
+            "type": "minecraft:linear",
+            "base": 0.2,
+            "per_level_above_first": 0.06
+          }
+        }
+      },
+      {
+        "requirements": {
+          "condition": "minecraft:entity_scores",
+          "type": "minecraft:entity_scores",
+          "entity": "this",
+          "scores": {
+            "gf.go": 1,
+            "gf.pitch": {
+              "min": -50,
+              "max": -31
+            },
+            "gf.b1": 1
+          }
+        },
+        "effect": {
+          "type": "minecraft:apply_impulse",
+          "direction": [
+            0.0,
+            0.76604,
+            0.64279
+          ],
+          "coordinate_scale": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "magnitude": {
+            "type": "minecraft:linear",
+            "base": 0.1,
+            "per_level_above_first": 0.03
+          }
+        }
+      },
+      {
+        "requirements": {
+          "condition": "minecraft:entity_scores",
+          "type": "minecraft:entity_scores",
+          "entity": "this",
+          "scores": {
+            "gf.go": 1,
+            "gf.pitch": {
+              "min": -30,
+              "max": -11
+            },
+            "gf.b8": 1
+          }
+        },
+        "effect": {
+          "type": "minecraft:apply_impulse",
+          "direction": [
+            0.0,
+            0.93969,
+            0.34202
+          ],
+          "coordinate_scale": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "magnitude": {
+            "type": "minecraft:linear",
+            "base": 0.8,
+            "per_level_above_first": 0.24
+          }
+        }
+      },
+      {
+        "requirements": {
+          "condition": "minecraft:entity_scores",
+          "type": "minecraft:entity_scores",
+          "entity": "this",
+          "scores": {
+            "gf.go": 1,
+            "gf.pitch": {
+              "min": -30,
+              "max": -11
+            },
+            "gf.b4": 1
+          }
+        },
+        "effect": {
+          "type": "minecraft:apply_impulse",
+          "direction": [
+            0.0,
+            0.93969,
+            0.34202
+          ],
+          "coordinate_scale": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "magnitude": {
+            "type": "minecraft:linear",
+            "base": 0.4,
+            "per_level_above_first": 0.12
+          }
+        }
+      },
+      {
+        "requirements": {
+          "condition": "minecraft:entity_scores",
+          "type": "minecraft:entity_scores",
+          "entity": "this",
+          "scores": {
+            "gf.go": 1,
+            "gf.pitch": {
+              "min": -30,
+              "max": -11
+            },
+            "gf.b2": 1
+          }
+        },
+        "effect": {
+          "type": "minecraft:apply_impulse",
+          "direction": [
+            0.0,
+            0.93969,
+            0.34202
+          ],
+          "coordinate_scale": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "magnitude": {
+            "type": "minecraft:linear",
+            "base": 0.2,
+            "per_level_above_first": 0.06
+          }
+        }
+      },
+      {
+        "requirements": {
+          "condition": "minecraft:entity_scores",
+          "type": "minecraft:entity_scores",
+          "entity": "this",
+          "scores": {
+            "gf.go": 1,
+            "gf.pitch": {
+              "min": -30,
+              "max": -11
+            },
+            "gf.b1": 1
+          }
+        },
+        "effect": {
+          "type": "minecraft:apply_impulse",
+          "direction": [
+            0.0,
+            0.93969,
+            0.34202
+          ],
+          "coordinate_scale": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "magnitude": {
+            "type": "minecraft:linear",
+            "base": 0.1,
+            "per_level_above_first": 0.03
+          }
+        }
+      },
+      {
+        "requirements": {
+          "condition": "minecraft:entity_scores",
+          "type": "minecraft:entity_scores",
+          "entity": "this",
+          "scores": {
+            "gf.go": 1,
+            "gf.pitch": {
+              "min": -10,
+              "max": 9
+            },
+            "gf.b8": 1
+          }
+        },
+        "effect": {
+          "type": "minecraft:apply_impulse",
+          "direction": [
+            0.0,
+            1.0,
+            -0.0
+          ],
+          "coordinate_scale": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "magnitude": {
+            "type": "minecraft:linear",
+            "base": 0.8,
+            "per_level_above_first": 0.24
+          }
+        }
+      },
+      {
+        "requirements": {
+          "condition": "minecraft:entity_scores",
+          "type": "minecraft:entity_scores",
+          "entity": "this",
+          "scores": {
+            "gf.go": 1,
+            "gf.pitch": {
+              "min": -10,
+              "max": 9
+            },
+            "gf.b4": 1
+          }
+        },
+        "effect": {
+          "type": "minecraft:apply_impulse",
+          "direction": [
+            0.0,
+            1.0,
+            -0.0
+          ],
+          "coordinate_scale": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "magnitude": {
+            "type": "minecraft:linear",
+            "base": 0.4,
+            "per_level_above_first": 0.12
+          }
+        }
+      },
+      {
+        "requirements": {
+          "condition": "minecraft:entity_scores",
+          "type": "minecraft:entity_scores",
+          "entity": "this",
+          "scores": {
+            "gf.go": 1,
+            "gf.pitch": {
+              "min": -10,
+              "max": 9
+            },
+            "gf.b2": 1
+          }
+        },
+        "effect": {
+          "type": "minecraft:apply_impulse",
+          "direction": [
+            0.0,
+            1.0,
+            -0.0
+          ],
+          "coordinate_scale": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "magnitude": {
+            "type": "minecraft:linear",
+            "base": 0.2,
+            "per_level_above_first": 0.06
+          }
+        }
+      },
+      {
+        "requirements": {
+          "condition": "minecraft:entity_scores",
+          "type": "minecraft:entity_scores",
+          "entity": "this",
+          "scores": {
+            "gf.go": 1,
+            "gf.pitch": {
+              "min": -10,
+              "max": 9
+            },
+            "gf.b1": 1
+          }
+        },
+        "effect": {
+          "type": "minecraft:apply_impulse",
+          "direction": [
+            0.0,
+            1.0,
+            -0.0
+          ],
+          "coordinate_scale": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "magnitude": {
+            "type": "minecraft:linear",
+            "base": 0.1,
+            "per_level_above_first": 0.03
+          }
+        }
+      },
+      {
+        "requirements": {
+          "condition": "minecraft:entity_scores",
+          "type": "minecraft:entity_scores",
+          "entity": "this",
+          "scores": {
+            "gf.go": 1,
+            "gf.pitch": {
+              "min": 10,
+              "max": 29
+            },
+            "gf.b8": 1
+          }
+        },
+        "effect": {
+          "type": "minecraft:apply_impulse",
+          "direction": [
+            0.0,
+            0.93969,
+            -0.34202
+          ],
+          "coordinate_scale": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "magnitude": {
+            "type": "minecraft:linear",
+            "base": 0.8,
+            "per_level_above_first": 0.24
+          }
+        }
+      },
+      {
+        "requirements": {
+          "condition": "minecraft:entity_scores",
+          "type": "minecraft:entity_scores",
+          "entity": "this",
+          "scores": {
+            "gf.go": 1,
+            "gf.pitch": {
+              "min": 10,
+              "max": 29
+            },
+            "gf.b4": 1
+          }
+        },
+        "effect": {
+          "type": "minecraft:apply_impulse",
+          "direction": [
+            0.0,
+            0.93969,
+            -0.34202
+          ],
+          "coordinate_scale": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "magnitude": {
+            "type": "minecraft:linear",
+            "base": 0.4,
+            "per_level_above_first": 0.12
+          }
+        }
+      },
+      {
+        "requirements": {
+          "condition": "minecraft:entity_scores",
+          "type": "minecraft:entity_scores",
+          "entity": "this",
+          "scores": {
+            "gf.go": 1,
+            "gf.pitch": {
+              "min": 10,
+              "max": 29
+            },
+            "gf.b2": 1
+          }
+        },
+        "effect": {
+          "type": "minecraft:apply_impulse",
+          "direction": [
+            0.0,
+            0.93969,
+            -0.34202
+          ],
+          "coordinate_scale": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "magnitude": {
+            "type": "minecraft:linear",
+            "base": 0.2,
+            "per_level_above_first": 0.06
+          }
+        }
+      },
+      {
+        "requirements": {
+          "condition": "minecraft:entity_scores",
+          "type": "minecraft:entity_scores",
+          "entity": "this",
+          "scores": {
+            "gf.go": 1,
+            "gf.pitch": {
+              "min": 10,
+              "max": 29
+            },
+            "gf.b1": 1
+          }
+        },
+        "effect": {
+          "type": "minecraft:apply_impulse",
+          "direction": [
+            0.0,
+            0.93969,
+            -0.34202
+          ],
+          "coordinate_scale": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "magnitude": {
+            "type": "minecraft:linear",
+            "base": 0.1,
+            "per_level_above_first": 0.03
+          }
+        }
+      },
+      {
+        "requirements": {
+          "condition": "minecraft:entity_scores",
+          "type": "minecraft:entity_scores",
+          "entity": "this",
+          "scores": {
+            "gf.go": 1,
+            "gf.pitch": {
+              "min": 30,
+              "max": 49
+            },
+            "gf.b8": 1
+          }
+        },
+        "effect": {
+          "type": "minecraft:apply_impulse",
+          "direction": [
+            0.0,
+            0.76604,
+            -0.64279
+          ],
+          "coordinate_scale": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "magnitude": {
+            "type": "minecraft:linear",
+            "base": 0.8,
+            "per_level_above_first": 0.24
+          }
+        }
+      },
+      {
+        "requirements": {
+          "condition": "minecraft:entity_scores",
+          "type": "minecraft:entity_scores",
+          "entity": "this",
+          "scores": {
+            "gf.go": 1,
+            "gf.pitch": {
+              "min": 30,
+              "max": 49
+            },
+            "gf.b4": 1
+          }
+        },
+        "effect": {
+          "type": "minecraft:apply_impulse",
+          "direction": [
+            0.0,
+            0.76604,
+            -0.64279
+          ],
+          "coordinate_scale": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "magnitude": {
+            "type": "minecraft:linear",
+            "base": 0.4,
+            "per_level_above_first": 0.12
+          }
+        }
+      },
+      {
+        "requirements": {
+          "condition": "minecraft:entity_scores",
+          "type": "minecraft:entity_scores",
+          "entity": "this",
+          "scores": {
+            "gf.go": 1,
+            "gf.pitch": {
+              "min": 30,
+              "max": 49
+            },
+            "gf.b2": 1
+          }
+        },
+        "effect": {
+          "type": "minecraft:apply_impulse",
+          "direction": [
+            0.0,
+            0.76604,
+            -0.64279
+          ],
+          "coordinate_scale": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "magnitude": {
+            "type": "minecraft:linear",
+            "base": 0.2,
+            "per_level_above_first": 0.06
+          }
+        }
+      },
+      {
+        "requirements": {
+          "condition": "minecraft:entity_scores",
+          "type": "minecraft:entity_scores",
+          "entity": "this",
+          "scores": {
+            "gf.go": 1,
+            "gf.pitch": {
+              "min": 30,
+              "max": 49
+            },
+            "gf.b1": 1
+          }
+        },
+        "effect": {
+          "type": "minecraft:apply_impulse",
+          "direction": [
+            0.0,
+            0.76604,
+            -0.64279
+          ],
+          "coordinate_scale": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "magnitude": {
+            "type": "minecraft:linear",
+            "base": 0.1,
+            "per_level_above_first": 0.03
+          }
+        }
+      },
+      {
+        "requirements": {
+          "condition": "minecraft:entity_scores",
+          "type": "minecraft:entity_scores",
+          "entity": "this",
+          "scores": {
+            "gf.go": 1,
+            "gf.pitch": {
+              "min": 50,
+              "max": 69
+            },
+            "gf.b8": 1
+          }
+        },
+        "effect": {
+          "type": "minecraft:apply_impulse",
+          "direction": [
+            0.0,
+            0.5,
+            -0.86603
+          ],
+          "coordinate_scale": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "magnitude": {
+            "type": "minecraft:linear",
+            "base": 0.8,
+            "per_level_above_first": 0.24
+          }
+        }
+      },
+      {
+        "requirements": {
+          "condition": "minecraft:entity_scores",
+          "type": "minecraft:entity_scores",
+          "entity": "this",
+          "scores": {
+            "gf.go": 1,
+            "gf.pitch": {
+              "min": 50,
+              "max": 69
+            },
+            "gf.b4": 1
+          }
+        },
+        "effect": {
+          "type": "minecraft:apply_impulse",
+          "direction": [
+            0.0,
+            0.5,
+            -0.86603
+          ],
+          "coordinate_scale": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "magnitude": {
+            "type": "minecraft:linear",
+            "base": 0.4,
+            "per_level_above_first": 0.12
+          }
+        }
+      },
+      {
+        "requirements": {
+          "condition": "minecraft:entity_scores",
+          "type": "minecraft:entity_scores",
+          "entity": "this",
+          "scores": {
+            "gf.go": 1,
+            "gf.pitch": {
+              "min": 50,
+              "max": 69
+            },
+            "gf.b2": 1
+          }
+        },
+        "effect": {
+          "type": "minecraft:apply_impulse",
+          "direction": [
+            0.0,
+            0.5,
+            -0.86603
+          ],
+          "coordinate_scale": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "magnitude": {
+            "type": "minecraft:linear",
+            "base": 0.2,
+            "per_level_above_first": 0.06
+          }
+        }
+      },
+      {
+        "requirements": {
+          "condition": "minecraft:entity_scores",
+          "type": "minecraft:entity_scores",
+          "entity": "this",
+          "scores": {
+            "gf.go": 1,
+            "gf.pitch": {
+              "min": 50,
+              "max": 69
+            },
+            "gf.b1": 1
+          }
+        },
+        "effect": {
+          "type": "minecraft:apply_impulse",
+          "direction": [
+            0.0,
+            0.5,
+            -0.86603
+          ],
+          "coordinate_scale": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "magnitude": {
+            "type": "minecraft:linear",
+            "base": 0.1,
+            "per_level_above_first": 0.03
+          }
+        }
+      },
+      {
+        "requirements": {
+          "condition": "minecraft:entity_scores",
+          "type": "minecraft:entity_scores",
+          "entity": "this",
+          "scores": {
+            "gf.go": 1,
+            "gf.pitch": {
+              "min": 70,
+              "max": 90
+            },
+            "gf.b8": 1
+          }
+        },
+        "effect": {
+          "type": "minecraft:apply_impulse",
+          "direction": [
+            0.0,
+            0.17365,
+            -0.98481
+          ],
+          "coordinate_scale": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "magnitude": {
+            "type": "minecraft:linear",
+            "base": 0.8,
+            "per_level_above_first": 0.24
+          }
+        }
+      },
+      {
+        "requirements": {
+          "condition": "minecraft:entity_scores",
+          "type": "minecraft:entity_scores",
+          "entity": "this",
+          "scores": {
+            "gf.go": 1,
+            "gf.pitch": {
+              "min": 70,
+              "max": 90
+            },
+            "gf.b4": 1
+          }
+        },
+        "effect": {
+          "type": "minecraft:apply_impulse",
+          "direction": [
+            0.0,
+            0.17365,
+            -0.98481
+          ],
+          "coordinate_scale": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "magnitude": {
+            "type": "minecraft:linear",
+            "base": 0.4,
+            "per_level_above_first": 0.12
+          }
+        }
+      },
+      {
+        "requirements": {
+          "condition": "minecraft:entity_scores",
+          "type": "minecraft:entity_scores",
+          "entity": "this",
+          "scores": {
+            "gf.go": 1,
+            "gf.pitch": {
+              "min": 70,
+              "max": 90
+            },
+            "gf.b2": 1
+          }
+        },
+        "effect": {
+          "type": "minecraft:apply_impulse",
+          "direction": [
+            0.0,
+            0.17365,
+            -0.98481
+          ],
+          "coordinate_scale": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "magnitude": {
+            "type": "minecraft:linear",
+            "base": 0.2,
+            "per_level_above_first": 0.06
+          }
+        }
+      },
+      {
+        "requirements": {
+          "condition": "minecraft:entity_scores",
+          "type": "minecraft:entity_scores",
+          "entity": "this",
+          "scores": {
+            "gf.go": 1,
+            "gf.pitch": {
+              "min": 70,
+              "max": 90
+            },
+            "gf.b1": 1
+          }
+        },
+        "effect": {
+          "type": "minecraft:apply_impulse",
+          "direction": [
+            0.0,
+            0.17365,
+            -0.98481
+          ],
+          "coordinate_scale": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "magnitude": {
+            "type": "minecraft:linear",
+            "base": 0.1,
+            "per_level_above_first": 0.03
+          }
+        }
+      },
+      {
+        "requirements": {
+          "condition": "minecraft:entity_scores",
+          "type": "minecraft:entity_scores",
+          "entity": "this",
+          "scores": {
+            "gf.go": 1
+          }
+        },
+        "effect": {
+          "type": "minecraft:run_function",
+          "function": "galeforce:launched"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "pack": {
+    "description": "Galeforce: right click your mace to ride the wind",
+    "min_format": [
+      107,
+      1
+    ],
+    "max_format": 129
+  }
+}
