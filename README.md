@@ -2,6 +2,8 @@
 
 <img src="Modrinth%20logo.png" width="128" alt="Galeforce icon">
 
+[**Galeforce on Modrinth**](https://modrinth.com/project/lWUseJ6G)
+
 **Galeforce** adds two mace enchantments powered by wind charges. Launch yourself up, then come crashing down.
 
 ## Enchantments
